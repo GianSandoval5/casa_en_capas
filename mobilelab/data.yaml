@@ -1,0 +1,10 @@
+schema_version: 1
+resources:
+  home-zones:
+    path: /api/home-zones
+    id: id
+    seed: seeds/home-zones.json
+  care-actions:
+    path: /api/care-actions
+    id: id
+    seed: seeds/care-actions.json
