@@ -1,0 +1,5 @@
+[
+  { "id": "demo-action-1", "title": "Buscar señales de humedad", "phase": "inspect", "dueDate": "2026-12-17T14:00:00.000Z", "completed": false, "note": "Dato sintético" },
+  { "id": "demo-action-2", "title": "Sellar unión de la ventana", "phase": "repair", "dueDate": "2026-12-16T14:00:00.000Z", "completed": false, "note": "No usar información real" },
+  { "id": "demo-action-3", "title": "Verificar la superficie reparada", "phase": "verify", "dueDate": "2026-12-17T14:00:00.000Z", "completed": false, "note": "Dato sintético" }
+]

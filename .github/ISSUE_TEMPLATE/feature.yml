@@ -1,0 +1,16 @@
+name: Propuesta de mejora
+description: Sugiere una mejora útil y acotada.
+title: "[Mejora]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Resultado esperado
+    validations:
+      required: true

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "demo-cocina-01",
+    "label": "Cocina principal",
+    "zoneKind": "kitchen",
+    "status": "observed",
+    "destination": "Ventana y grifería",
+    "createdAt": "2026-12-12T12:00:00.000Z",
+    "checks": [
+      { "id": "demo-check-1", "name": "Sellos de ventana", "checked": true, "urgent": true },
+      { "id": "demo-check-2", "name": "Unión del lavadero", "checked": false, "urgent": true }
+    ]
+  },
+  {
+    "id": "demo-oficina-01",
+    "label": "Estudio compacto",
+    "zoneKind": "office",
+    "status": "planned",
+    "destination": "Pared norte",
+    "createdAt": "2026-12-11T12:00:00.000Z",
+    "checks": [{ "id": "demo-check-3", "name": "Pintura junto al zócalo", "checked": true, "urgent": false }]
+  }
+]
